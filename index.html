@@ -15,27 +15,31 @@
 <body>
     <!--         Navbar         -->
 
-    <div class="navbar">
-        <div class="container">
-            <div class="navbar-parent">
-                <div class="navbar-items">
-                    <div class="navbar-items-inner">
-                        <h2 class="navbar-logo">The UX </h2>
-                        <ul class="navbar-links ">
-                            <li><a href="#home">HOME</a></li>
-                            <img src="./imgs/star-solid-full.png" />
-                            <li><a href="#LATEST ARTICLES">LATEST ARTICLES</a></li>
-                            <img src="./imgs/star-solid-full.png" />
-                            <li><a href="#AUTHORS">AUTHORS</a></li>
-                            <img src="./imgs/star-solid-full.png" />
-                            <li><a href="#COMMUNITY">COMMUNITY</a></li>
-                        </ul>
-                        <button class="navbar-btn">SUBSCRIBE NOW</button>
-                    </div>
-                </div>
-            </div>
-        </div>
+  <div class="navbar">
+  <div class="container">
+    <div class="navbar-items-inner">
+
+      <h2 class="navbar-logo">The UX</h2>
+
+      <div class="menu-toggle" onclick="toggleMenu()">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+
+      <ul class="navbar-links">
+        <li><a href="#home">HOME</a></li>
+        <li><a href="#LATEST ARTICLES">LATEST ARTICLES</a></li>
+        <li><a href="#AUTHORS">AUTHORS</a></li>
+        <li><a href="#COMMUNITY">COMMUNITY</a></li>
+      </ul>
+
+      <button class="navbar-btn">SUBSCRIBE NOW</button>
+
     </div>
+  </div>
+</div>
+      
     <!--         Navbar         -->
 
     <!--        Hero Section         -->
@@ -536,5 +540,11 @@
 
 
 </body>
+<script>
+function toggleMenu(){
+let menu = document.querySelector(".navbar-links")
+menu.classList.toggle("active")
+}
+</script>
 
 </html>
